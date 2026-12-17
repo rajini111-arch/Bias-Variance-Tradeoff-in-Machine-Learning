@@ -1,0 +1,5 @@
+metric,value
+Lowest test MSE degree,13
+Lowest CV MSE degree,6
+Lowest empirical bias² degree,8
+Lowest empirical variance degree,6
